@@ -1,5 +1,7 @@
 import numpy as np
 
-rng = np.random.default_rng(seed= 2)
+rng = np.random.default_rng()
 
-print(rng.integers(low=1, high=101, size=(2, 4)))
+Emojes = np.array(["😎", "🤩", "👾", "🌍", "✔"])
+Emojes = rng.choice(Emojes, size=(3, 6))
+print(Emojes)
